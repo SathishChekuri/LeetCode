@@ -1,40 +1,31 @@
 class MyStack {
-        Queue<Integer> q;
-        Queue<Integer> st;
+    Queue <Integer> q;
+    Queue<Integer> st;
     public MyStack() {
         q=new LinkedList<>();
         st=new LinkedList<>();
     }
     
     public void push(int x) {
-        q.offer(x);
+            while(!st.isEmpty()){
+                q.add(st.poll());
+            }
+            st.add(x);
+            while(!q.isEmpty()){
+                st.add(q.poll());
+            }
     }
     
     public int pop() {
-       while(q.size()>1){
-         st.offer(q.poll());
-       }
-      int val =  q.poll();
-       while(st.size()!=0){
-        q.offer(st.poll());
-       }
-       return val;
+        return st.poll();
     }
     
     public int top() {
-        int val=0;
-        while(!q.isEmpty()){
-            if(q.size()==1) val=q.peek();
-            st.offer(q.poll());
-        }
-          while(st.size()!=0){
-        q.offer(st.poll());
-       }
-        return val;
+        return st.peek();
     }
     
     public boolean empty() {
-        return st.isEmpty()&&q.isEmpty();
+        return st.isEmpty() && q.isEmpty();
     }
 }
 
