@@ -1,9 +1,9 @@
 class MyQueue {
-        Stack <Integer> st;
-        Stack<Integer> q;
+    Stack<Integer> st;
+    Stack<Integer> q;
     public MyQueue() {
-        st=new Stack<>();
-        q=new Stack<>();
+        st = new Stack<>();
+        q= new Stack<>();
     }
     
     public void push(int x) {
@@ -11,29 +11,21 @@ class MyQueue {
     }
     
     public int pop() {
-        while(!st.isEmpty()){
-            q.push(st.pop());
-        }
+        while(!st.isEmpty()) q.push(st.pop());
         int val=q.pop();
-        while(!q.isEmpty()){
-            st.push(q.pop());
-        }
+        while(!q.isEmpty()) st.push(q.pop());
         return val;
     }
     
     public int peek() {
-         while(!st.isEmpty()){
-            q.push(st.pop());
-        }
+        while(!st.isEmpty()) q.push(st.pop());
         int val=q.peek();
-        while(!q.isEmpty()){
-            st.push(q.pop());
-        }
+        while(!q.isEmpty()) st.push(q.pop());
         return val;
     }
     
     public boolean empty() {
-        return st.isEmpty();
+        return st.isEmpty() && q.isEmpty();
     }
 }
 
