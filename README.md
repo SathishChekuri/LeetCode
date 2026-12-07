@@ -76,6 +76,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/SathishChekuri/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
+| [0402-remove-k-digits](https://github.com/SathishChekuri/LeetCode/tree/main/0402-remove-k-digits/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SathishChekuri/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SathishChekuri/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -249,6 +250,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0402-remove-k-digits](https://github.com/SathishChekuri/LeetCode/tree/main/0402-remove-k-digits/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SathishChekuri/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SathishChekuri/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/SathishChekuri/LeetCode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
@@ -260,6 +262,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0020-valid-parentheses](https://github.com/SathishChekuri/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0225-implement-stack-using-queues](https://github.com/SathishChekuri/LeetCode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/SathishChekuri/LeetCode/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0402-remove-k-digits](https://github.com/SathishChekuri/LeetCode/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/SathishChekuri/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/SathishChekuri/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0735-asteroid-collision](https://github.com/SathishChekuri/LeetCode/tree/main/0735-asteroid-collision/) | Medium |
@@ -275,6 +278,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0402-remove-k-digits](https://github.com/SathishChekuri/LeetCode/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/SathishChekuri/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/SathishChekuri/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/SathishChekuri/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
