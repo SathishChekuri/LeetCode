@@ -27,6 +27,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SathishChekuri/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/SathishChekuri/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/SathishChekuri/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/SathishChekuri/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/SathishChekuri/LeetCode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SathishChekuri/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/SathishChekuri/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -267,6 +268,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0503-next-greater-element-ii](https://github.com/SathishChekuri/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0735-asteroid-collision](https://github.com/SathishChekuri/LeetCode/tree/main/0735-asteroid-collision/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/SathishChekuri/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/SathishChekuri/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/SathishChekuri/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SathishChekuri/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Queue
@@ -282,6 +284,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0496-next-greater-element-i](https://github.com/SathishChekuri/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/SathishChekuri/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/SathishChekuri/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/SathishChekuri/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/SathishChekuri/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Monotonic Queue
 | Problem Name | Difficulty |
