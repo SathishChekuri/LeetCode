@@ -264,6 +264,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/SathishChekuri/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
+| [0155-min-stack](https://github.com/SathishChekuri/LeetCode/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/SathishChekuri/LeetCode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/SathishChekuri/LeetCode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0402-remove-k-digits](https://github.com/SathishChekuri/LeetCode/tree/main/0402-remove-k-digits/) | Medium |
@@ -298,6 +299,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/SathishChekuri/LeetCode/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/SathishChekuri/LeetCode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/SathishChekuri/LeetCode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/SathishChekuri/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
