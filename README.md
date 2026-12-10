@@ -32,6 +32,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [1882-process-tasks-using-servers](https://github.com/SathishChekuri/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/SathishChekuri/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/SathishChekuri/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SathishChekuri/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/SathishChekuri/LeetCode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SathishChekuri/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -152,6 +153,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0525-contiguous-array](https://github.com/SathishChekuri/LeetCode/tree/main/0525-contiguous-array/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SathishChekuri/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SathishChekuri/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/SathishChekuri/LeetCode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/SathishChekuri/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -183,6 +185,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0735-asteroid-collision](https://github.com/SathishChekuri/LeetCode/tree/main/0735-asteroid-collision/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/SathishChekuri/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SathishChekuri/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3271-hash-divided-string](https://github.com/SathishChekuri/LeetCode/tree/main/3271-hash-divided-string/) | Medium |
 | [3360-stone-removal-game](https://github.com/SathishChekuri/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SathishChekuri/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
