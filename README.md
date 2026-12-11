@@ -22,6 +22,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0525-contiguous-array](https://github.com/SathishChekuri/LeetCode/tree/main/0525-contiguous-array/) | Medium |
 | [0735-asteroid-collision](https://github.com/SathishChekuri/LeetCode/tree/main/0735-asteroid-collision/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/SathishChekuri/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/SathishChekuri/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/SathishChekuri/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/SathishChekuri/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -202,6 +203,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SathishChekuri/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/SathishChekuri/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
+| [1004-max-consecutive-ones-iii](https://github.com/SathishChekuri/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SathishChekuri/LeetCode/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/SathishChekuri/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/SathishChekuri/LeetCode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -212,6 +214,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0525-contiguous-array](https://github.com/SathishChekuri/LeetCode/tree/main/0525-contiguous-array/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/SathishChekuri/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/SathishChekuri/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SathishChekuri/LeetCode/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SathishChekuri/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -266,6 +269,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/SathishChekuri/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/SathishChekuri/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SathishChekuri/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/SathishChekuri/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
