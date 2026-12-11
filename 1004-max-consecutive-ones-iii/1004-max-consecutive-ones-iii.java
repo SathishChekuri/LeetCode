@@ -1,20 +1,17 @@
 class Solution {
     public int longestOnes(int[] nums, int k) {
-        int f=0;//no.of flips
-        int c=0;//no of 1s in the aray
-        int mxl=0;
-        int i=0;
-        for(int j=0;j<nums.length;j++){
-            if(nums[j]==0) f++;
-            if(f>k){
-                while(i<=j&&f>k){
-                    if(nums[i]==1) c--;
-                   else  f--;
-                   i++;
-                }
+        int c=0;
+        int l=0,r=0,mxl=0;
+        while(r<nums.length){
+            if(nums[r]==0) c++;
+            if(c>k){
+                if(nums[l]==0) c--;
+                l++;
             }
-           mxl=Math.max(mxl,j-i+1);
-        //max length
+            if(c<=k){
+                mxl=Math.max(mxl,r-l+1);
+            }
+            r++;
         }
         return mxl;
     }
