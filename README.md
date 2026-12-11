@@ -21,6 +21,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0503-next-greater-element-ii](https://github.com/SathishChekuri/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0525-contiguous-array](https://github.com/SathishChekuri/LeetCode/tree/main/0525-contiguous-array/) | Medium |
 | [0735-asteroid-collision](https://github.com/SathishChekuri/LeetCode/tree/main/0735-asteroid-collision/) | Medium |
+| [0904-fruit-into-baskets](https://github.com/SathishChekuri/LeetCode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/SathishChekuri/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/SathishChekuri/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -159,6 +160,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0146-lru-cache](https://github.com/SathishChekuri/LeetCode/tree/main/0146-lru-cache/) | Medium |
 | [0496-next-greater-element-i](https://github.com/SathishChekuri/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0525-contiguous-array](https://github.com/SathishChekuri/LeetCode/tree/main/0525-contiguous-array/) | Medium |
+| [0904-fruit-into-baskets](https://github.com/SathishChekuri/LeetCode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SathishChekuri/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -203,6 +205,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SathishChekuri/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/SathishChekuri/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0904-fruit-into-baskets](https://github.com/SathishChekuri/LeetCode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/SathishChekuri/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SathishChekuri/LeetCode/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/SathishChekuri/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
