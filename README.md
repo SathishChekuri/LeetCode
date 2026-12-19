@@ -34,6 +34,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SathishChekuri/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/SathishChekuri/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/SathishChekuri/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SathishChekuri/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SathishChekuri/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/SathishChekuri/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/SathishChekuri/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
@@ -97,6 +98,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0020-valid-parentheses](https://github.com/SathishChekuri/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0402-remove-k-digits](https://github.com/SathishChekuri/LeetCode/tree/main/0402-remove-k-digits/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SathishChekuri/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SathishChekuri/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SathishChekuri/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SathishChekuri/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -278,6 +280,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0042-trapping-rain-water](https://github.com/SathishChekuri/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0189-rotate-array](https://github.com/SathishChekuri/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SathishChekuri/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SathishChekuri/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SathishChekuri/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/SathishChekuri/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/SathishChekuri/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
