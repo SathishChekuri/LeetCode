@@ -1,61 +1,57 @@
 class Solution {
     public long subArrayRanges(int[] nums) {
-        int pse[]=find_pse(nums);
-        int pge[]=find_pge(nums);
-        int nse[]=find_nse(nums);
-        int nge[]=find_nge(nums);
-        long sum=0,n=nums.length;
+        int n=nums.length;
+        int pge[]=new int[n];
+        int nge[]=new int[n];
+        int nse[]=new int[n];
+        int pse[]=new int[n];
+        findPge(pge,nums);
+        findPse(pse,nums);
+        findNge(nge,nums);
+        findNse(nse,nums);
+        long sum=0;
         for(int i=0;i<n;i++){
-            long max=(i-pge[i])*(long)nums[i];
-            max*=(nge[i]-i);
-            long min=(i-pse[i])*(long)nums[i];
-            min*=(nse[i]-i);
-            sum+=(max-min);
+            long mx=(long)(i-pge[i])*(nge[i]-i)*nums[i];
+            long mn=(long)(i-pse[i])*(nse[i]-i)*nums[i];
+            sum+=mx-mn;
         }
         return sum;
+
     }
-    int [] find_pse(int [] nums){
-        int ans[]=new int[nums.length];
+    void findPge(int []pge,int [] nums){
         Stack<Integer> st=new Stack<>();
         for(int i=0;i<nums.length;i++){
-            while(!st.isEmpty() && nums[st.peek()] > nums[i]) st.pop();
-            if(st.isEmpty()) ans[i]=-1;
-            else ans[i]=st.peek();
+         while(!st.isEmpty() && nums[st.peek()]<nums[i]) st.pop();
+            if(st.isEmpty()) pge[i]=-1;
+            else pge[i]=st.peek();
             st.push(i);
         }
-        return ans;
     }
-    int [] find_nse(int [] nums){
-        int ans[]=new int[nums.length];
-        Stack<Integer> st=new Stack<>();
-        for(int i=nums.length-1 ;i>=0;i--){
-            while(!st.isEmpty() && nums[st.peek()] >= nums[i]) st.pop();
-            if(st.isEmpty()) ans[i]=nums.length;
-            else ans[i]=st.peek();
-            st.push(i);
-        }
-        return ans;
-    }
-    int [] find_pge(int [] nums){
-        int ans[]=new int[nums.length];
+    void findPse(int []pse,int [] nums){
         Stack<Integer> st=new Stack<>();
         for(int i=0;i<nums.length;i++){
-            while(!st.isEmpty() && nums[st.peek()] < nums[i]) st.pop();
-            if(st.isEmpty()) ans[i]=-1;
-            else ans[i]=st.peek();
+            while(!st.isEmpty() && nums[st.peek()]>nums[i]) st.pop();
+            if(st.isEmpty()) pse[i]=-1;
+            else pse[i]=st.peek();
             st.push(i);
         }
-        return ans;
     }
-    int [] find_nge(int [] nums){
-        int ans[]=new int[nums.length];
+    void findNge(int []nge,int [] nums){
         Stack<Integer> st=new Stack<>();
         for(int i=nums.length-1;i>=0;i--){
-            while(!st.isEmpty() && nums[st.peek()] <= nums[i]) st.pop();
-            if(st.isEmpty()) ans[i]=nums.length;
-            else ans[i]=st.peek();
+            while(!st.isEmpty() && nums[st.peek()]<=nums[i]) st.pop();
+            if(st.isEmpty()) nge[i]=nums.length;
+            else nge[i]=st.peek();
             st.push(i);
         }
-        return ans;
+    }
+    void findNse(int []nse,int [] nums){
+        Stack<Integer> st=new Stack<>();
+        for(int i=nums.length-1;i>=0;i--){
+            while(!st.isEmpty() && nums[st.peek()]>=nums[i]) st.pop();
+            if(st.isEmpty()) nse[i]=nums.length;
+            else nse[i]=st.peek();
+            st.push(i);
+        }
     }
 }
