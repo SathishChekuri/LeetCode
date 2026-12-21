@@ -99,6 +99,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0402-remove-k-digits](https://github.com/SathishChekuri/LeetCode/tree/main/0402-remove-k-digits/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SathishChekuri/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/SathishChekuri/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SathishChekuri/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SathishChekuri/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SathishChekuri/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -191,6 +192,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0042-trapping-rain-water](https://github.com/SathishChekuri/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0907-sum-of-subarray-minimums](https://github.com/SathishChekuri/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SathishChekuri/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/SathishChekuri/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SathishChekuri/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SathishChekuri/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SathishChekuri/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
