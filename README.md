@@ -12,6 +12,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/SathishChekuri/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/SathishChekuri/LeetCode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0137-single-number-ii](https://github.com/SathishChekuri/LeetCode/tree/main/0137-single-number-ii/) | Medium |
 | [0189-rotate-array](https://github.com/SathishChekuri/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/SathishChekuri/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SathishChekuri/LeetCode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -73,6 +74,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0137-single-number-ii](https://github.com/SathishChekuri/LeetCode/tree/main/0137-single-number-ii/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/SathishChekuri/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SathishChekuri/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/SathishChekuri/LeetCode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
