@@ -36,6 +36,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/SathishChekuri/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/SathishChekuri/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SathishChekuri/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SathishChekuri/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/SathishChekuri/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/SathishChekuri/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
@@ -109,6 +110,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0402-remove-k-digits](https://github.com/SathishChekuri/LeetCode/tree/main/0402-remove-k-digits/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SathishChekuri/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/SathishChekuri/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SathishChekuri/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SathishChekuri/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -191,6 +193,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0904-fruit-into-baskets](https://github.com/SathishChekuri/LeetCode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SathishChekuri/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/SathishChekuri/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SathishChekuri/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -205,6 +208,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/SathishChekuri/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/SathishChekuri/LeetCode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SathishChekuri/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Dynamic Programming
