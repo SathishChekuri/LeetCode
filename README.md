@@ -291,6 +291,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SathishChekuri/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/SathishChekuri/LeetCode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/SathishChekuri/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SathishChekuri/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/SathishChekuri/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
