@@ -109,6 +109,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0020-valid-parentheses](https://github.com/SathishChekuri/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0402-remove-k-digits](https://github.com/SathishChekuri/LeetCode/tree/main/0402-remove-k-digits/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/SathishChekuri/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SathishChekuri/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/SathishChekuri/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -193,6 +194,7 @@ This repository contains the LeetCode problems I solve and their solutions, auto
 | [0904-fruit-into-baskets](https://github.com/SathishChekuri/LeetCode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/SathishChekuri/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SathishChekuri/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/SathishChekuri/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/SathishChekuri/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/SathishChekuri/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
